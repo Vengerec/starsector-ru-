@@ -1,0 +1,2 @@
+# starsector-ru-
+Русификатор Starsector
